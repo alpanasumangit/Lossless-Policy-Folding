@@ -1,0 +1,46 @@
+{
+  "source": "Supplied manuscript, Table V and Section VI-E. Point and interval summaries only. No reconstructed run data.",
+  "engines": [
+    "Primary",
+    "SimPy"
+  ],
+  "latency": [
+    [
+      0.9992,
+      0.9901,
+      1.0084
+    ],
+    [
+      0.9874,
+      0.9608,
+      1.0147
+    ]
+  ],
+  "violation_pp": [
+    [
+      -0.026,
+      -0.094,
+      0.041
+    ],
+    [
+      -0.027,
+      -0.122,
+      0.067
+    ]
+  ],
+  "strategies": [
+    "Reliability",
+    "Balanced",
+    "HEFT"
+  ],
+  "H_pct": [
+    33.9,
+    30,
+    10.6
+  ],
+  "F_pct": [
+    23,
+    27.4,
+    22.9
+  ]
+}
